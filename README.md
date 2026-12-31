@@ -41,6 +41,8 @@ https://archive.ics.uci.edu/dataset/352/online+retail
 ## 4. Tools and Technologies
 
 - Python
+- MySQL
+- MySQL Workbench
 - Pandas
 - NumPy
 - Matplotlib
@@ -81,6 +83,23 @@ RFM represents:
 
 K-Means clustering was used to identify four customer segments and support targeted business strategies.
 
+
+### SQL Business Analysis
+
+The cleaned retail dataset containing 524,878 records was successfully imported into MySQL.
+
+SQL queries were used to perform:
+
+- Data validation and record counting
+- Business KPI calculations
+- Monthly sales analysis
+- Geographical sales analysis
+- Top-performing products and charges analysis
+
+The SQL business KPIs were consistent with the results obtained using Python.
+
+SQL script: [SQL Business Analysis](03_sql_analysis.sql)
+
 ## 6. Key Performance Indicators
 
 | Business KPI | Result |
@@ -117,6 +136,7 @@ Retail-Sales-Customer-Analytics/
 - notebooks/
   - 01_data_cleaning.ipynb
   - 02_exploratory_data_analysis_clean.ipynb
+- 03_sql_analysis.sql
 - README.md
 - .gitignore
 
