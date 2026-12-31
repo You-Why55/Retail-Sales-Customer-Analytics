@@ -181,3 +181,21 @@ Ironhack Data Analytics Capstone Project
 December 2026
 
 GitHub: https://github.com/You-Why55
+
+
+## Tableau Retail Sales Dashboard
+
+An interactive Tableau dashboard was developed to visualise key business performance indicators, monthly sales trends, geographical sales performance and the top 10 items by revenue.
+
+![Retail Sales Dashboard](dashboard/Retail_Sales_Dashboard.png)
+
+### Dashboard Insights
+
+- Total sales revenue: £10,642,110.80
+- Total orders: 19,960
+- Unique customers: 4,338
+- Average order value: £533.17
+- November 2011 recorded the highest monthly revenue.
+- The United Kingdom was the largest market by revenue.
+
+The dashboard supports data-driven business decisions, sales monitoring and strategic planning.
